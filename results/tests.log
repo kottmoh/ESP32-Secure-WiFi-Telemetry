@@ -1,0 +1,19 @@
+test_bounds (test_protocol.Tests.test_bounds) ... ok
+test_direction_separation (test_protocol.Tests.test_direction_separation) ... ok
+test_every_frame_bit (test_protocol.Tests.test_every_frame_bit) ... ok
+test_fragmentation (test_protocol.Tests.test_fragmentation) ... ok
+test_hello_changes_keys (test_protocol.Tests.test_hello_changes_keys) ... ok
+test_known_vector (test_protocol.Tests.test_known_vector) ... ok
+test_random_roundtrip (test_protocol.Tests.test_random_roundtrip) ... ok
+test_replay (test_protocol.Tests.test_replay) ... ok
+test_replay_across_sessions (test_protocol.Tests.test_replay_across_sessions) ... ok
+test_skipped_sequence (test_protocol.Tests.test_skipped_sequence) ... ok
+test_socket_commands (test_protocol.Tests.test_socket_commands) ... ok
+test_tamper_does_not_dispatch (test_protocol.Tests.test_tamper_does_not_dispatch) ... ok
+test_truncated_and_extended (test_protocol.Tests.test_truncated_and_extended) ... ok
+test_wrong_psk (test_protocol.Tests.test_wrong_psk) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.018s
+
+OK

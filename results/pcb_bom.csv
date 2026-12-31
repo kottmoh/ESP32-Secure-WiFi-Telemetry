@@ -1,0 +1,26 @@
+ref,value,footprint
+J1,7-12V DC,Telemetry:HDR_2
+F1,500mA fuse,Telemetry:FUSE_1206
+D1,SS34,Telemetry:SMB_DIODE
+U2,TSR 1-2433,Telemetry:SIP3_BUCK
+C1,22uF 25V,Telemetry:CAP_1206
+C2,22uF 10V,Telemetry:CAP_1206
+U1,ESP32-C3-WROOM-02 / 02U,Telemetry:ESP32-C3-WROOM-common
+C3,10uF,Telemetry:CAP_1206
+C4,100nF,Telemetry:CAP_0805
+R1,10k,Telemetry:RES_0805
+C5,1uF,Telemetry:CAP_0805
+R2,10k,Telemetry:RES_0805
+R3,10k,Telemetry:RES_0805
+R4,10k,Telemetry:RES_0805
+J2,RESET switch,Telemetry:HDR_2
+J3,BOOT switch,Telemetry:HDR_2
+J4,UART 3V3,Telemetry:HDR_3
+J5,I2C 3V3,Telemetry:HDR_4
+R5,4.7k,Telemetry:RES_0805
+R6,4.7k,Telemetry:RES_0805
+J6,GPIO expansion,Telemetry:HDR_6
+J7,Analog 0-3.3V,Telemetry:HDR_3
+R7,1k,Telemetry:RES_0805
+C6,100nF,Telemetry:CAP_0805
+J8,Rail test,Telemetry:HDR_2

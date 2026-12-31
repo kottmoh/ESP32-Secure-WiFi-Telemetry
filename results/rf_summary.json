@@ -1,0 +1,57 @@
+{
+  "frequency_GHz": 2.437,
+  "wavelength_mm": 123.0170118998769,
+  "quarter_wave_free_space_mm": 30.754252974969226,
+  "assumed_tx_dBm": 15,
+  "assumed_ap_gain_dBi": 2,
+  "noise_floor_dBm": -93.98970004336019,
+  "threshold_dBm": -82,
+  "ten_meter_indoor": {
+    "PCB module": {
+      "mean_rssi_dBm": -59.18489380557786,
+      "snr_dB": 34.80480623778233,
+      "probability_above_threshold": 0.9999283834848622
+    },
+    "External dipole": {
+      "mean_rssi_dBm": -57.78489380557786,
+      "snr_dB": 36.20480623778233,
+      "probability_above_threshold": 0.9999727976354299
+    }
+  },
+  "mismatch_examples": {
+    "-6": {
+      "VSWR": 3.00952047507449,
+      "loss_dB": 1.2562757749181508
+    },
+    "-10": {
+      "VSWR": 1.924950591148529,
+      "loss_dB": 0.4575749056067512
+    },
+    "-15": {
+      "VSWR": 1.4325808425575168,
+      "loss_dB": 0.13955433882055845
+    },
+    "-20": {
+      "VSWR": 1.2222222222222223,
+      "loss_dB": 0.04364805402450088
+    }
+  },
+  "illustrative_rlc": {
+    "R_ohm": 50,
+    "L_nH": 5.0,
+    "C_pF": 0.8530199740252711,
+    "note": "Series RLC example only; not extracted antenna impedance"
+  },
+  "ofdm_baseband": {
+    "sample_rate_MHz": 20.0,
+    "ifft_size": 64,
+    "active_tones": 52,
+    "cyclic_prefix_samples": 16,
+    "spacing_kHz": 312.5,
+    "useful_symbol_us": 3.1999999999999997,
+    "guard_interval_us": 0.7999999999999999,
+    "symbols": 192,
+    "median_PAPR_dB": 6.743038275703583,
+    "maximum_PAPR_dB": 10.62484800042649
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "environment": "localhost TCP Python client and Python behavioral simulator; excludes ESP32/RF",
+  "warmup": 20,
+  "samples": 500,
+  "successful_responses": 520,
+  "median_ms": 0.28354999999999997,
+  "p95_ms": 0.6445,
+  "max_ms": 1.0254,
+  "bytes_per_status_request": 29,
+  "bytes_per_status_response": 38
+}

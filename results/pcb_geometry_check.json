@@ -1,0 +1,33 @@
+{
+  "checked_foreign_net_copper_pairs": 58665,
+  "minimum_conservative_clearance_mm": 0.275,
+  "violations_below_0p2_mm": [],
+  "physical_pad_groups_by_net": {
+    "GPIO7": 1,
+    "ADC1": 1,
+    "STRAP2": 1,
+    "3V3": 1,
+    "UART_RX": 1,
+    "STRAP8": 1,
+    "GPIO6": 1,
+    "SDA": 1,
+    "BOOT": 1,
+    "GPIO0": 1,
+    "GPIO10": 1,
+    "EN": 1,
+    "GPIO3": 1,
+    "VPROT": 1,
+    "SCL": 1,
+    "ADC_RAW": 1,
+    "VFUSED": 1,
+    "UART_TX": 1,
+    "GND": 1,
+    "VIN": 1
+  },
+  "unconnected_nets": {},
+  "pcb_pad_count": 76,
+  "schematic_wire_count": 76,
+  "schematic_label_count": 76,
+  "schematic_no_connect_count": 2,
+  "native_erc_drc": "not run"
+}

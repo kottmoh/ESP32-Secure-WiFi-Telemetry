@@ -1,0 +1,9 @@
+ESP-IDF v5.5.1, ESP32-C3 build was attempted with the installed SDK.
+Status: BLOCKED (no target firmware binary verified).
+CMake could not identify/execute the RISC-V GCC compiler; Windows reported
+Illegal System DLL Relocation (WinError 623). Direct compiler, assembler and
+objdump execution also failed with the same host error. Git's helper shell
+reported access denied for an MSYS kernel object during configuration.
+No successful cross-compilation, flash, physical Wi-Fi exchange or RF measurement
+is claimed. The Python protocol/loopback and assembly source-interpreter tests
+are independent of this blocked firmware build.

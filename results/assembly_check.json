@@ -1,0 +1,6 @@
+{
+  "method": "RV32I source-level interpreter (not compiled nor hardware)",
+  "load_cases": 10005,
+  "sequence_cases": 50030,
+  "status": "pass"
+}

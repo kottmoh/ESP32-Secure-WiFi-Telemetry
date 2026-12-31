@@ -1,0 +1,14 @@
+{
+  "check": "generator routing graph and pin/net parity; not KiCad ERC/DRC",
+  "parts": 25,
+  "named_nets": 20,
+  "connected_pin_assignments": 74,
+  "nc_pins": 2,
+  "tracks": 325,
+  "vias": 40,
+  "layers": 4,
+  "unresolved": [],
+  "graph_connected": true,
+  "schematic_pcb_pin_parity": true,
+  "plane_zones_filled": false
+}
