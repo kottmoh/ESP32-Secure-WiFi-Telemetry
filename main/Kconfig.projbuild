@@ -1,0 +1,15 @@
+menu "Secure telemetry"
+config TELEMETRY_WIFI_SSID
+    string "Wi-Fi SSID"
+    default ""
+config TELEMETRY_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+config TELEMETRY_PSK_HEX
+    string "32-byte per-device PSK (64 hex digits)"
+    default ""
+config TELEMETRY_PORT
+    int "TCP port"
+    range 1024 65535
+    default 8765
+endmenu
